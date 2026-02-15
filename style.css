@@ -1,0 +1,112 @@
+/* front form google front */
+@import url('https://fonts.googleapis.com/css2?family=Raleway:ital,wght@0,100..900;1,100..900&display=swap');
+*{
+    margin: 0;
+    padding: 0;
+    font-family: sans-serif;
+    font-weight: 400;
+}
+:root{
+    --verydarkmerron:#450920;
+    --darkmerron:#a53860;
+    --mediummerron:#da627d;
+    --litemerron:#ffa5ab;
+    --verylightmerron:#f9dbbd;
+
+}
+header{
+    height: 100vh;
+    width: 100%;
+    background-color: var(--verydarkmerron);
+}
+.nav{
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 10px;
+    /* background-color: var(--mediummerron); */
+    color: var(--verylightmerron);
+
+}
+.nav-menus{
+    display: flex;
+    text-decoration: none;
+    list-style: none;
+    gap: 10px;
+    
+}
+.btn1{
+    border-radius: none;
+    padding: 6px 20px;
+    background-color: var(--mediummerron);
+    color: var(--verylightmerron);
+    border-radius: 10px;
+    /* font-size: 15px; */
+}
+.btn1:hover{
+    cursor:pointer;
+    box-shadow: 1px 1px 2px var(--litemerron);
+    transform: translate(0,2px);
+
+
+}
+.btn2{
+    padding:6px 20px;
+    border-radius: 10px;
+    background-color: transparent;
+    color: var(--litemerron);
+    border-color: #f9dbbd;
+    border-style: solid;
+
+}
+.btn2:hover{
+    box-shadow: 1px 1px 2px var(--verylightmerron);
+    transform: translate(0px,2px);
+}
+/* Hero section styling */
+.hero-section{
+   display: flex;
+   align-items: center;
+   justify-content: space-evenly; 
+}
+.hero-section-texts{
+    width: 40%;
+
+}
+.hero-section-texts > h1{
+    color: var(--mediummerron);
+    font-size: 50px;
+    font-weight: 600;
+
+}
+.hero-section-texts >h3{
+    color: var(--verylightmerron);
+    font-size: 35px;
+    font-weight: 300;
+
+}
+.hero-section-texts >p{
+    color: var(--darkmerron);
+}
+.hero-section-img{
+    width: 40%;
+}
+.hero-section-img > img{
+    width: 350px;
+    margin-top: 50px;
+    border-radius: 25px 100px;
+}
+.hero-section-texts > button{
+    width: 80%;
+    padding: 5px 15px;
+    border-radius: 10px;
+    border: none;
+    background-color: var(--litemerron);
+    color: var(--verydarkmerron);
+    /* font-weight: 200; */
+}
+.hero-section-texts > button:hover{
+    transform: translate(2px)
+    box-shadow: 1px var(--litemerron);
+
+}
